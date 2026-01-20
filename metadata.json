@@ -1,0 +1,7 @@
+{
+  "name": "GachaEats",
+  "description": "A gameified pixel-art gacha experience for college students to decide what to eat, respecting dietary constraints and fitness goals.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
