@@ -56,7 +56,7 @@ const GachaHome: React.FC<GachaHomeProps> = ({ userState, setUserState, onDraw }
 
     // Dispense phase
     setCountdown(null);
-    setPhase('dispense');
+    // setPhase('dispense');
     setDrawStatus('SUPPLY INCOMING!');
 
     try {
